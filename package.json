@@ -1,0 +1,1 @@
+{"name":"studio-caroline-silva","private":true,"type":"module","scripts":{"build":"node build.mjs","dev":"node preview.mjs"}}
